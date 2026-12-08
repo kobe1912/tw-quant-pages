@@ -2,19 +2,19 @@
   "schema_version": "3.0",
   "strategy_version": "research-v3-sinopac",
   "provider": "SINOPAC_SHIOAJI",
-  "asof": "2026-12-07",
-  "generated_at": "2026-12-08T07:10:36.049507+08:00",
+  "asof": "2026-12-08",
+  "generated_at": "2026-12-09T05:30:48.534259+08:00",
   "mode": "EOD_RESEARCH",
   "universe": 339,
-  "data_ready": 209,
+  "data_ready": 214,
   "current_ready": 5,
   "execution_ready": 0,
   "sync": {
     "requests": 80,
     "max_requests": 80,
-    "initialized": 252,
+    "initialized": 258,
     "usage": {
-      "remaining_bytes": 515823386,
+      "remaining_bytes": 515126203,
       "limit_bytes": 524288000
     }
   },
@@ -263,6 +263,7 @@
       "price": 38.6,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -483,20 +484,20 @@
       "groups": [
         "電子支付"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-03-12",
+      "price": 44.0,
+      "sample_days": 97,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "暖機不足：97/250根",
+        "行情日期落後最新股票",
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 20,
+      "ma20": 50.66,
+      "rsi": 18.52,
+      "daily_return_pct": -5.882352941176472,
       "signals": []
     },
     {
@@ -612,20 +613,18 @@
       "groups": [
         "遊戲相關"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-08",
+      "price": 30.3,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 29.85,
+      "rsi": 51.17,
+      "daily_return_pct": 0.33112582781458233,
       "signals": []
     },
     {
@@ -661,6 +660,7 @@
       "price": 94.5,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -1727,6 +1727,7 @@
       "price": 40.1,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -1859,6 +1860,7 @@
       "price": 140.0,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -2673,6 +2675,7 @@
       "price": 37.75,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -2839,20 +2842,17 @@
       "groups": [
         "面板三喵"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-08",
+      "price": 11.3,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 11.56,
+      "rsi": 46.85,
+      "daily_return_pct": 2.7272727272727337,
       "signals": []
     },
     {
@@ -4159,20 +4159,18 @@
       "groups": [
         "電子紙"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-08",
+      "price": 62.3,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 62.53,
+      "rsi": 45.16,
+      "daily_return_pct": 5.414551607444995,
       "signals": []
     },
     {
@@ -5959,21 +5957,54 @@
       "groups": [
         "比特幣與板卡"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-08",
+      "price": 83.7,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
-      "signals": []
+      "legacy_score": 75,
+      "ma20": 75.05,
+      "rsi": 53.47,
+      "daily_return_pct": 7.860824742268058,
+      "signals": [
+        {
+          "strategy_id": "S1",
+          "strategy_version": "research-v3-sinopac",
+          "family": "trend_pullback",
+          "name": "趨勢回測",
+          "direction": "long",
+          "signal_date": "2026-12-08",
+          "status": "DATA_MISSING",
+          "stop_price": 75.1,
+          "target_price": null,
+          "estimated_rr": null,
+          "reference_price": 83.7,
+          "atr": 6.459192832002393,
+          "anchor_time": "2026-12-08",
+          "setup_id": "6150:S1:2026-12-08",
+          "reasons": [
+            "MA20/MA60多頭",
+            "回測MA20收紅站回"
+          ],
+          "high_risk": false,
+          "backtest_status": "UNVALIDATED",
+          "entry_plan": "NEXT_SESSION_OPEN",
+          "symbol": "6150",
+          "execution_eligibility": false,
+          "data_quality": [
+            "除權息還原／交易日曆／交易狀態尚未校驗"
+          ],
+          "action": "RESEARCH_CANDIDATE",
+          "primary": true,
+          "stock_name": "撼訊",
+          "groups": [
+            "比特幣與板卡"
+          ],
+          "provider": "SINOPAC_SHIOAJI"
+        }
+      ]
     },
     {
       "symbol": "2465",
@@ -6150,20 +6181,18 @@
       "groups": [
         "元宇宙"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-08",
+      "price": 12.1,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 12.63,
+      "rsi": 35.19,
+      "daily_return_pct": 1.680672268907557,
       "signals": []
     },
     {
@@ -8179,6 +8208,41 @@
       "provider": "SINOPAC_SHIOAJI"
     },
     {
+      "strategy_id": "S1",
+      "strategy_version": "research-v3-sinopac",
+      "family": "trend_pullback",
+      "name": "趨勢回測",
+      "direction": "long",
+      "signal_date": "2026-12-08",
+      "status": "DATA_MISSING",
+      "stop_price": 75.1,
+      "target_price": null,
+      "estimated_rr": null,
+      "reference_price": 83.7,
+      "atr": 6.459192832002393,
+      "anchor_time": "2026-12-08",
+      "setup_id": "6150:S1:2026-12-08",
+      "reasons": [
+        "MA20/MA60多頭",
+        "回測MA20收紅站回"
+      ],
+      "high_risk": false,
+      "backtest_status": "UNVALIDATED",
+      "entry_plan": "NEXT_SESSION_OPEN",
+      "symbol": "6150",
+      "execution_eligibility": false,
+      "data_quality": [
+        "除權息還原／交易日曆／交易狀態尚未校驗"
+      ],
+      "action": "RESEARCH_CANDIDATE",
+      "primary": true,
+      "stock_name": "撼訊",
+      "groups": [
+        "比特幣與板卡"
+      ],
+      "provider": "SINOPAC_SHIOAJI"
+    },
+    {
       "strategy_id": "S6",
       "strategy_version": "research-v3-sinopac",
       "family": "short_reversal",
@@ -8469,8 +8533,8 @@
       "name": "MCU",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 1,
-      "coverage_pct": 14.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8590,8 +8654,8 @@
       "name": "元宇宙",
       "source_members": 4,
       "active_members": 4,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 25.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8766,12 +8830,12 @@
       "name": "比特幣與板卡",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 16.7,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
-      "candidate_count": 0
+      "candidate_count": 1
     },
     {
       "name": "特殊鋼鐵",
@@ -8788,8 +8852,8 @@
       "name": "矽晶圓",
       "source_members": 4,
       "active_members": 4,
-      "ready_members": 1,
-      "coverage_pct": 25.0,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8887,8 +8951,8 @@
       "name": "觀光",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 1,
-      "coverage_pct": 16.7,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8920,8 +8984,8 @@
       "name": "記憶體通路",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 1,
-      "coverage_pct": 14.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9096,8 +9160,8 @@
       "name": "電子紙",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9118,8 +9182,8 @@
       "name": "面板三喵",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
