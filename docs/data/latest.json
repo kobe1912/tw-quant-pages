@@ -2,19 +2,19 @@
   "schema_version": "3.0",
   "strategy_version": "research-v3-sinopac",
   "provider": "SINOPAC_SHIOAJI",
-  "asof": "2026-12-09",
-  "generated_at": "2026-12-10T08:18:11.715513+08:00",
+  "asof": "2026-12-10",
+  "generated_at": "2026-12-11T10:50:11.772479+08:00",
   "mode": "EOD_RESEARCH",
   "universe": 339,
-  "data_ready": 219,
+  "data_ready": 224,
   "current_ready": 5,
   "execution_ready": 0,
   "sync": {
     "requests": 80,
     "max_requests": 80,
-    "initialized": 264,
+    "initialized": 270,
     "usage": {
-      "remaining_bytes": 510003964,
+      "remaining_bytes": 510705275,
       "limit_bytes": 524288000
     }
   },
@@ -1905,6 +1905,7 @@
       "price": 62.9,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -2139,20 +2140,18 @@
       "groups": [
         "神盾集團，幾乎一起動"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-10",
+      "price": 27.7,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 27.4,
+      "rsi": 61.64,
+      "daily_return_pct": 1.8382352941176405,
       "signals": []
     },
     {
@@ -2562,6 +2561,7 @@
       "price": 41.5,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -3057,6 +3057,7 @@
       "price": 524.0,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -3073,20 +3074,17 @@
       "groups": [
         "CCL銅箔基板"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-10",
+      "price": 663.0,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 765.15,
+      "rsi": 53.14,
+      "daily_return_pct": 1.8433179723502224,
       "signals": []
     },
     {
@@ -3208,6 +3206,7 @@
       "price": 81.5,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -3644,6 +3643,7 @@
       "price": 344.5,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -4974,20 +4974,17 @@
       "groups": [
         "工業電腦"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-10",
+      "price": 118.5,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 10,
+      "ma20": 87.37,
+      "rsi": 87.52,
+      "daily_return_pct": 3.04347826086957,
       "signals": []
     },
     {
@@ -5691,20 +5688,18 @@
       "groups": [
         "連接線"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-10",
+      "price": 95.5,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 93.49,
+      "rsi": 66.45,
+      "daily_return_pct": 0.5263157894736858,
       "signals": []
     },
     {
@@ -6576,20 +6571,17 @@
       "groups": [
         "太陽能"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-10",
+      "price": 17.75,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 17.85,
+      "rsi": 61.17,
+      "daily_return_pct": 3.197674418604657,
       "signals": []
     },
     {
@@ -7707,20 +7699,19 @@
       "groups": [
         "充電樁"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-03-13",
+      "price": 46.1,
+      "sample_days": 96,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "暖機不足：96/250根",
+        "行情日期落後最新股票",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 48.09,
+      "rsi": 46.22,
+      "daily_return_pct": 0.43572984749455923,
       "signals": []
     },
     {
@@ -8527,8 +8518,8 @@
       "name": "MCU",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 1,
-      "coverage_pct": 14.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8725,8 +8716,8 @@
       "name": "台積電設備",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 1,
-      "coverage_pct": 16.7,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8736,8 +8727,8 @@
       "name": "太陽能",
       "source_members": 8,
       "active_members": 8,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 12.5,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8791,8 +8782,8 @@
       "name": "工業電腦",
       "source_members": 10,
       "active_members": 10,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 10.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8802,8 +8793,8 @@
       "name": "散熱",
       "source_members": 8,
       "active_members": 8,
-      "ready_members": 1,
-      "coverage_pct": 12.5,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8846,8 +8837,8 @@
       "name": "矽晶圓",
       "source_members": 4,
       "active_members": 4,
-      "ready_members": 1,
-      "coverage_pct": 25.0,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8857,8 +8848,8 @@
       "name": "神盾集團，幾乎一起動",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 16.7,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9055,8 +9046,8 @@
       "name": "連接線",
       "source_members": 5,
       "active_members": 5,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 20.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
