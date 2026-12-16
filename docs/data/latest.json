@@ -3,18 +3,18 @@
   "strategy_version": "research-v3-sinopac",
   "provider": "SINOPAC_SHIOAJI",
   "asof": "2026-12-15",
-  "generated_at": "2026-12-15T14:56:44.995507+08:00",
+  "generated_at": "2026-12-16T12:29:58.253880+08:00",
   "mode": "EOD_RESEARCH",
   "universe": 339,
-  "data_ready": 234,
-  "current_ready": 5,
+  "data_ready": 239,
+  "current_ready": 10,
   "execution_ready": 0,
   "sync": {
     "requests": 80,
     "max_requests": 80,
-    "initialized": 282,
+    "initialized": 288,
     "usage": {
-      "remaining_bytes": 514489519,
+      "remaining_bytes": 513324915,
       "limit_bytes": 524288000
     }
   },
@@ -1500,20 +1500,17 @@
       "groups": [
         "隱形眼鏡"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-15",
+      "price": 362.5,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 365.8,
+      "rsi": 54.55,
+      "daily_return_pct": -1.7615176151761558,
       "signals": []
     },
     {
@@ -1610,20 +1607,18 @@
       "groups": [
         "內嵌式利基型記憶體"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-15",
+      "price": 48.45,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 52.04,
+      "rsi": 46.59,
+      "daily_return_pct": -1.323828920570258,
       "signals": []
     },
     {
@@ -1872,20 +1867,17 @@
       "groups": [
         "矽晶圓"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-15",
+      "price": 473.0,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 524.75,
+      "rsi": 49.53,
+      "daily_return_pct": -3.665987780040736,
       "signals": []
     },
     {
@@ -2637,20 +2629,18 @@
       "groups": [
         "MCU"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-15",
+      "price": 33.65,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 36.84,
+      "rsi": 36.36,
+      "daily_return_pct": 0.4477611940298498,
       "signals": []
     },
     {
@@ -6469,20 +6459,18 @@
       "groups": [
         "太陽能"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-15",
+      "price": 24.3,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 35,
+      "ma20": 24.3,
+      "rsi": 56.35,
+      "daily_return_pct": 5.65217391304349,
       "signals": []
     },
     {
@@ -6962,20 +6950,19 @@
       "groups": [
         "台塑四寶"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-03-19",
+      "price": 57.4,
+      "sample_days": 97,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "暖機不足：97/250根",
+        "行情日期落後最新股票",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 75,
+      "ma20": 57.03,
+      "rsi": 53.99,
+      "daily_return_pct": 0.7017543859649145,
       "signals": []
     },
     {
@@ -8500,8 +8487,8 @@
       "name": "MCU",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 14.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8654,8 +8641,8 @@
       "name": "內嵌式利基型記憶體",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8709,8 +8696,8 @@
       "name": "太陽能",
       "source_members": 8,
       "active_members": 8,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 12.5,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8819,8 +8806,8 @@
       "name": "矽晶圓",
       "source_members": 4,
       "active_members": 4,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 25.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9083,8 +9070,8 @@
       "name": "隱形眼鏡",
       "source_members": 4,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
