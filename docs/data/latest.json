@@ -2,19 +2,19 @@
   "schema_version": "3.0",
   "strategy_version": "research-v3-sinopac",
   "provider": "SINOPAC_SHIOAJI",
-  "asof": "2026-12-18",
-  "generated_at": "2026-12-18T23:54:26.873989+08:00",
+  "asof": "2026-12-21",
+  "generated_at": "2026-12-22T03:20:24.870877+08:00",
   "mode": "EOD_RESEARCH",
   "universe": 339,
-  "data_ready": 254,
+  "data_ready": 259,
   "current_ready": 5,
   "execution_ready": 0,
   "sync": {
     "requests": 80,
     "max_requests": 80,
-    "initialized": 306,
+    "initialized": 312,
     "usage": {
-      "remaining_bytes": 514167544,
+      "remaining_bytes": 516921065,
       "limit_bytes": 524288000
     }
   },
@@ -438,20 +438,18 @@
       "groups": [
         "電子商務"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-21",
+      "price": 41.25,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 40.06,
+      "rsi": 52.73,
+      "daily_return_pct": -0.36231884057971175,
       "signals": []
     },
     {
@@ -461,20 +459,18 @@
       "groups": [
         "電子支付"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-21",
+      "price": 32.85,
+      "sample_days": 281,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 31.7,
+      "rsi": 56.68,
+      "daily_return_pct": -0.1519756838905706,
       "signals": []
     },
     {
@@ -901,20 +897,17 @@
       "groups": [
         "軍工"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-21",
+      "price": 171.0,
+      "sample_days": 281,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 160.35,
+      "rsi": 56.22,
+      "daily_return_pct": 3.3232628398791597,
       "signals": []
     },
     {
@@ -1017,6 +1010,7 @@
       "price": 96.7,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -1470,21 +1464,58 @@
       "groups": [
         "隱形眼鏡"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-21",
+      "price": 338.0,
+      "sample_days": 281,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
-      "signals": []
+      "legacy_score": 55,
+      "ma20": 323.88,
+      "rsi": 55.34,
+      "daily_return_pct": -2.4531024531024515,
+      "signals": [
+        {
+          "strategy_id": "S6",
+          "strategy_version": "research-v3-sinopac",
+          "family": "short_reversal",
+          "name": "空方反轉",
+          "direction": "short",
+          "signal_date": "2026-12-21",
+          "status": "DATA_MISSING",
+          "stop_price": 352.0,
+          "target_price": 286.5,
+          "estimated_rr": 3.679,
+          "reference_price": 338.0,
+          "atr": 15.703518534496004,
+          "anchor_time": "2026-12-10",
+          "setup_id": "6782:S6:2026-12-10",
+          "reasons": [
+            "高檔右頭轉弱",
+            "尚未跌破頸線"
+          ],
+          "high_risk": true,
+          "backtest_status": "UNVALIDATED",
+          "entry_plan": "NEXT_SESSION_OPEN",
+          "boundary": 319.0,
+          "symbol": "6782",
+          "execution_eligibility": false,
+          "data_quality": [
+            "除權息還原／交易日曆／交易狀態尚未校驗"
+          ],
+          "action": "RESEARCH_CANDIDATE",
+          "primary": true,
+          "warnings": [
+            "借券可得性未確認；僅空方觀察"
+          ],
+          "stock_name": "視陽",
+          "groups": [
+            "隱形眼鏡"
+          ],
+          "provider": "SINOPAC_SHIOAJI"
+        }
+      ]
     },
     {
       "symbol": "6491",
@@ -2102,6 +2133,7 @@
       "price": 34.25,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -2145,6 +2177,7 @@
       "price": 44.95,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -2356,20 +2389,19 @@
       "groups": [
         "驅動IC"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-03-25",
+      "price": 197.0,
+      "sample_days": 98,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "暖機不足：98/250根",
+        "行情日期落後最新股票",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 55,
+      "ma20": 196.0,
+      "rsi": 58.9,
+      "daily_return_pct": 1.285347043701801,
       "signals": []
     },
     {
@@ -2421,20 +2453,18 @@
       "groups": [
         "高速傳輸"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-21",
+      "price": 76.1,
+      "sample_days": 281,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 81.15,
+      "rsi": 31.75,
+      "daily_return_pct": 1.7379679144384985,
       "signals": []
     },
     {
@@ -2878,6 +2908,7 @@
       "price": 1600.0,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -4143,6 +4174,7 @@
       "price": 86.6,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -7948,6 +7980,45 @@
       "family": "short_reversal",
       "name": "空方反轉",
       "direction": "short",
+      "signal_date": "2026-12-21",
+      "status": "DATA_MISSING",
+      "stop_price": 352.0,
+      "target_price": 286.5,
+      "estimated_rr": 3.679,
+      "reference_price": 338.0,
+      "atr": 15.703518534496004,
+      "anchor_time": "2026-12-10",
+      "setup_id": "6782:S6:2026-12-10",
+      "reasons": [
+        "高檔右頭轉弱",
+        "尚未跌破頸線"
+      ],
+      "high_risk": true,
+      "backtest_status": "UNVALIDATED",
+      "entry_plan": "NEXT_SESSION_OPEN",
+      "boundary": 319.0,
+      "symbol": "6782",
+      "execution_eligibility": false,
+      "data_quality": [
+        "除權息還原／交易日曆／交易狀態尚未校驗"
+      ],
+      "action": "RESEARCH_CANDIDATE",
+      "primary": true,
+      "warnings": [
+        "借券可得性未確認；僅空方觀察"
+      ],
+      "stock_name": "視陽",
+      "groups": [
+        "隱形眼鏡"
+      ],
+      "provider": "SINOPAC_SHIOAJI"
+    },
+    {
+      "strategy_id": "S6",
+      "strategy_version": "research-v3-sinopac",
+      "family": "short_reversal",
+      "name": "空方反轉",
+      "direction": "short",
       "signal_date": "2026-10-29",
       "status": "DATA_MISSING",
       "stop_price": 284.0,
@@ -8458,8 +8529,8 @@
       "name": "LED",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 1,
-      "coverage_pct": 14.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8546,8 +8617,8 @@
       "name": "伺服器",
       "source_members": 4,
       "active_members": 4,
-      "ready_members": 1,
-      "coverage_pct": 25.0,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8799,8 +8870,8 @@
       "name": "神盾集團，幾乎一起動",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 2,
-      "coverage_pct": 33.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8854,8 +8925,8 @@
       "name": "美容美膚",
       "source_members": 5,
       "active_members": 5,
-      "ready_members": 1,
-      "coverage_pct": 20.0,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8986,8 +9057,8 @@
       "name": "軍工",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 14.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9052,12 +9123,12 @@
       "name": "隱形眼鏡",
       "source_members": 4,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
-      "candidate_count": 0
+      "candidate_count": 1
     },
     {
       "name": "電器電纜，用銅比重高",
@@ -9074,8 +9145,8 @@
       "name": "電子商務",
       "source_members": 5,
       "active_members": 5,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 20.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9085,8 +9156,8 @@
       "name": "電子支付",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9162,8 +9233,8 @@
       "name": "高速傳輸",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 16.7,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
