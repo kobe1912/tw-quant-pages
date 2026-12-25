@@ -3,18 +3,18 @@
   "strategy_version": "research-v3-sinopac",
   "provider": "SINOPAC_SHIOAJI",
   "asof": "2026-12-24",
-  "generated_at": "2026-12-25T00:44:49.626061+08:00",
+  "generated_at": "2026-12-26T00:45:48.478848+08:00",
   "mode": "EOD_RESEARCH",
   "universe": 339,
-  "data_ready": 274,
-  "current_ready": 5,
+  "data_ready": 279,
+  "current_ready": 10,
   "execution_ready": 0,
   "sync": {
     "requests": 80,
     "max_requests": 80,
-    "initialized": 330,
+    "initialized": 336,
     "usage": {
-      "remaining_bytes": 513651553,
+      "remaining_bytes": 510650169,
       "limit_bytes": 524288000
     }
   },
@@ -369,20 +369,19 @@
       "groups": [
         "電子商務"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-03-27",
+      "price": 179.5,
+      "sample_days": 96,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "暖機不足：96/250根",
+        "行情日期落後最新股票",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 179.25,
+      "rsi": 53.12,
+      "daily_return_pct": -0.8287292817679592,
       "signals": []
     },
     {
@@ -1761,20 +1760,17 @@
       "groups": [
         "記憶體通路"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-24",
+      "price": 146.5,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 144.88,
+      "rsi": 47.19,
+      "daily_return_pct": 0.0,
       "signals": []
     },
     {
@@ -1826,20 +1822,17 @@
       "groups": [
         "記憶體通路"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-24",
+      "price": 1610.0,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 1630.5,
+      "rsi": 40.13,
+      "daily_return_pct": 3.205128205128216,
       "signals": []
     },
     {
@@ -3431,20 +3424,17 @@
       "groups": [
         "MOSFET"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-24",
+      "price": 96.8,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 101.72,
+      "rsi": 37.32,
+      "daily_return_pct": -0.7179487179487243,
       "signals": []
     },
     {
@@ -5481,20 +5471,18 @@
       "groups": [
         "車用二極體"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-24",
+      "price": 111.5,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 106.3,
+      "rsi": 58.62,
+      "daily_return_pct": 0.45045045045044585,
       "signals": []
     },
     {
@@ -7372,20 +7360,18 @@
       "groups": [
         "黃金"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-24",
+      "price": 66.4,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 20,
+      "ma20": 68.23,
+      "rsi": 39.46,
+      "daily_return_pct": -1.0432190760059412,
       "signals": []
     },
     {
@@ -8527,8 +8513,8 @@
       "name": "MOSFET",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8967,8 +8953,8 @@
       "name": "記憶體通路",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 2,
+      "coverage_pct": 28.6,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9000,8 +8986,8 @@
       "name": "車用二極體",
       "source_members": 4,
       "active_members": 4,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 25.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9220,8 +9206,8 @@
       "name": "黃金",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
