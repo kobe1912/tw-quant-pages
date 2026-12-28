@@ -2,19 +2,19 @@
   "schema_version": "3.0",
   "strategy_version": "research-v3-sinopac",
   "provider": "SINOPAC_SHIOAJI",
-  "asof": "2026-12-24",
-  "generated_at": "2026-12-26T00:45:48.478848+08:00",
+  "asof": "2026-12-28",
+  "generated_at": "2026-12-29T04:16:08.602929+08:00",
   "mode": "EOD_RESEARCH",
   "universe": 339,
-  "data_ready": 279,
-  "current_ready": 10,
+  "data_ready": 283,
+  "current_ready": 11,
   "execution_ready": 0,
   "sync": {
     "requests": 80,
     "max_requests": 80,
-    "initialized": 336,
+    "initialized": 339,
     "usage": {
-      "remaining_bytes": 510650169,
+      "remaining_bytes": 514236184,
       "limit_bytes": 524288000
     }
   },
@@ -787,19 +787,19 @@
       "groups": [
         "軍工"
       ],
-      "date": "2026-10-19",
-      "price": 98.6,
-      "sample_days": 279,
+      "date": "2026-12-18",
+      "price": 91.2,
+      "sample_days": 321,
       "issues": [
         "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 20,
-      "ma20": 100.52,
-      "rsi": 34.62,
-      "daily_return_pct": -1.4000000000000012,
+      "legacy_score": 0,
+      "ma20": 92.52,
+      "rsi": 43.82,
+      "daily_return_pct": 2.0134228187919323,
       "signals": []
     },
     {
@@ -855,6 +855,7 @@
       "price": 31.65,
       "sample_days": 281,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -1764,6 +1765,7 @@
       "price": 146.5,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -1826,6 +1828,7 @@
       "price": 1610.0,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -3003,6 +3006,7 @@
       "price": 158.5,
       "sample_days": 281,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -3428,6 +3432,7 @@
       "price": 96.8,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -5070,6 +5075,7 @@
       "price": 428.0,
       "sample_days": 281,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -5215,60 +5221,18 @@
       "groups": [
         "車用零組件"
       ],
-      "date": "2026-10-19",
-      "price": 81.5,
-      "sample_days": 279,
+      "date": "2026-12-28",
+      "price": 74.3,
+      "sample_days": 326,
       "issues": [
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 55,
-      "ma20": 80.12,
-      "rsi": 62.5,
-      "daily_return_pct": -2.39520958083832,
-      "signals": [
-        {
-          "strategy_id": "S6",
-          "strategy_version": "research-v3-sinopac",
-          "family": "short_reversal",
-          "name": "空方反轉",
-          "direction": "short",
-          "signal_date": "2026-10-19",
-          "status": "DATA_MISSING",
-          "stop_price": 84.4,
-          "target_price": 71.1,
-          "estimated_rr": 3.586,
-          "reference_price": 81.5,
-          "atr": 1.5055911523616543,
-          "anchor_time": "2026-08-28",
-          "setup_id": "1319:S6:2026-08-28",
-          "reasons": [
-            "高檔右頭轉弱",
-            "尚未跌破頸線"
-          ],
-          "high_risk": true,
-          "backtest_status": "UNVALIDATED",
-          "entry_plan": "NEXT_SESSION_OPEN",
-          "boundary": 77.7,
-          "symbol": "1319",
-          "execution_eligibility": false,
-          "data_quality": [
-            "行情日期落後最新股票",
-            "除權息還原／交易日曆／交易狀態尚未校驗"
-          ],
-          "action": "RESEARCH_CANDIDATE",
-          "primary": true,
-          "warnings": [
-            "借券可得性未確認；僅空方觀察"
-          ],
-          "stock_name": "東陽",
-          "groups": [
-            "車用零組件"
-          ],
-          "provider": "SINOPAC_SHIOAJI"
-        }
-      ]
+      "legacy_score": 25,
+      "ma20": 70.73,
+      "rsi": 71.64,
+      "daily_return_pct": -2.2368421052631593,
+      "signals": []
     },
     {
       "symbol": "2230",
@@ -5391,6 +5355,7 @@
       "price": 20.4,
       "sample_days": 281,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -5475,6 +5440,7 @@
       "price": 111.5,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -6650,20 +6616,17 @@
       "groups": [
         "風力發電"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-28",
+      "price": 60.1,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 15,
+      "ma20": 58.8,
+      "rsi": 60.0,
+      "daily_return_pct": -6.965944272445812,
       "signals": []
     },
     {
@@ -6806,6 +6769,7 @@
       "price": 15.6,
       "sample_days": 281,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -6823,18 +6787,17 @@
       "groups": [
         "台塑四寶"
       ],
-      "date": "2026-10-19",
-      "price": 78.2,
-      "sample_days": 279,
+      "date": "2026-12-28",
+      "price": 58.3,
+      "sample_days": 326,
       "issues": [
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 55,
-      "ma20": 72.03,
-      "rsi": 67.58,
-      "daily_return_pct": -4.750304506699132,
+      "legacy_score": 0,
+      "ma20": 59.09,
+      "rsi": 46.15,
+      "daily_return_pct": -1.1864406779661052,
       "signals": []
     },
     {
@@ -6844,18 +6807,17 @@
       "groups": [
         "台塑四寶"
       ],
-      "date": "2026-10-19",
-      "price": 303.5,
-      "sample_days": 279,
+      "date": "2026-12-28",
+      "price": 180.5,
+      "sample_days": 326,
       "issues": [
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 55,
-      "ma20": 276.3,
-      "rsi": 68.04,
-      "daily_return_pct": -1.140065146579805,
+      "legacy_score": 0,
+      "ma20": 221.62,
+      "rsi": 31.1,
+      "daily_return_pct": -1.6348773841961872,
       "signals": []
     },
     {
@@ -6865,60 +6827,18 @@
       "groups": [
         "台塑四寶"
       ],
-      "date": "2026-10-19",
-      "price": 75.5,
-      "sample_days": 279,
+      "date": "2026-12-28",
+      "price": 59.6,
+      "sample_days": 326,
       "issues": [
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 55,
-      "ma20": 72.47,
-      "rsi": 61.27,
-      "daily_return_pct": -4.06607369758577,
-      "signals": [
-        {
-          "strategy_id": "S6",
-          "strategy_version": "research-v3-sinopac",
-          "family": "short_reversal",
-          "name": "空方反轉",
-          "direction": "short",
-          "signal_date": "2026-10-19",
-          "status": "DATA_MISSING",
-          "stop_price": 78.3,
-          "target_price": 51.6,
-          "estimated_rr": 8.536,
-          "reference_price": 75.5,
-          "atr": 4.030802222810091,
-          "anchor_time": "2026-09-03",
-          "setup_id": "1326:S6:2026-09-03",
-          "reasons": [
-            "高檔右頭轉弱",
-            "尚未跌破頸線"
-          ],
-          "high_risk": true,
-          "backtest_status": "UNVALIDATED",
-          "entry_plan": "NEXT_SESSION_OPEN",
-          "boundary": 64.9,
-          "symbol": "1326",
-          "execution_eligibility": false,
-          "data_quality": [
-            "行情日期落後最新股票",
-            "除權息還原／交易日曆／交易狀態尚未校驗"
-          ],
-          "action": "RESEARCH_CANDIDATE",
-          "primary": true,
-          "warnings": [
-            "借券可得性未確認；僅空方觀察"
-          ],
-          "stock_name": "台化",
-          "groups": [
-            "台塑四寶"
-          ],
-          "provider": "SINOPAC_SHIOAJI"
-        }
-      ]
+      "legacy_score": 0,
+      "ma20": 60.62,
+      "rsi": 44.44,
+      "daily_return_pct": -0.8319467554076532,
+      "signals": []
     },
     {
       "symbol": "6505",
@@ -6949,18 +6869,18 @@
       "groups": [
         "二線塑化"
       ],
-      "date": "2026-10-19",
-      "price": 13.15,
-      "sample_days": 279,
+      "date": "2026-12-28",
+      "price": 9.6,
+      "sample_days": 326,
       "issues": [
-        "行情日期落後最新股票",
+        "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 55,
-      "ma20": 12.8,
-      "rsi": 58.23,
-      "daily_return_pct": -1.4981273408239626,
+      "legacy_score": 0,
+      "ma20": 10.01,
+      "rsi": 37.98,
+      "daily_return_pct": -1.1328527291452284,
       "signals": []
     },
     {
@@ -6970,19 +6890,18 @@
       "groups": [
         "二線塑化"
       ],
-      "date": "2026-10-19",
-      "price": 14.35,
-      "sample_days": 279,
+      "date": "2026-12-28",
+      "price": 10.65,
+      "sample_days": 326,
       "issues": [
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 25,
-      "ma20": 14.45,
-      "rsi": 50.72,
-      "daily_return_pct": -2.3809523809523836,
+      "legacy_score": 0,
+      "ma20": 11.19,
+      "rsi": 38.0,
+      "daily_return_pct": -0.9302325581395321,
       "signals": []
     },
     {
@@ -6992,62 +6911,19 @@
       "groups": [
         "二線塑化"
       ],
-      "date": "2026-10-19",
-      "price": 12.85,
-      "sample_days": 279,
+      "date": "2026-12-28",
+      "price": 9.43,
+      "sample_days": 326,
       "issues": [
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 55,
-      "ma20": 12.57,
-      "rsi": 61.54,
-      "daily_return_pct": -2.281368821292784,
-      "signals": [
-        {
-          "strategy_id": "S6",
-          "strategy_version": "research-v3-sinopac",
-          "family": "short_reversal",
-          "name": "空方反轉",
-          "direction": "short",
-          "signal_date": "2026-10-19",
-          "status": "DATA_MISSING",
-          "stop_price": 13.15,
-          "target_price": 10.3,
-          "estimated_rr": 8.5,
-          "reference_price": 12.85,
-          "atr": 0.4399296526264826,
-          "anchor_time": "2026-09-01",
-          "setup_id": "1305:S6:2026-09-01",
-          "reasons": [
-            "高檔右頭轉弱",
-            "尚未跌破頸線"
-          ],
-          "high_risk": true,
-          "backtest_status": "UNVALIDATED",
-          "entry_plan": "NEXT_SESSION_OPEN",
-          "boundary": 11.7,
-          "symbol": "1305",
-          "execution_eligibility": false,
-          "data_quality": [
-            "行情日期落後最新股票",
-            "20日平均成交金額不足",
-            "除權息還原／交易日曆／交易狀態尚未校驗"
-          ],
-          "action": "RESEARCH_CANDIDATE",
-          "primary": true,
-          "warnings": [
-            "借券可得性未確認；僅空方觀察"
-          ],
-          "stock_name": "華夏",
-          "groups": [
-            "二線塑化"
-          ],
-          "provider": "SINOPAC_SHIOAJI"
-        }
-      ]
+      "legacy_score": 0,
+      "ma20": 9.73,
+      "rsi": 38.79,
+      "daily_return_pct": -0.2116402116402072,
+      "signals": []
     },
     {
       "symbol": "1309",
@@ -7056,20 +6932,18 @@
       "groups": [
         "二線塑化"
       ],
-      "date": "2026-01-21",
-      "price": 11.7,
-      "sample_days": 102,
+      "date": "2026-12-28",
+      "price": 9.74,
+      "sample_days": 326,
       "issues": [
-        "暖機不足：102/250根",
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 55,
-      "ma20": 11.49,
-      "rsi": 60.78,
-      "daily_return_pct": -0.42553191489361764,
+      "legacy_score": 0,
+      "ma20": 10.04,
+      "rsi": 44.69,
+      "daily_return_pct": -1.6161616161616155,
       "signals": []
     },
     {
@@ -7337,20 +7211,18 @@
       "groups": [
         "黃金"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-28",
+      "price": 17.0,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 0,
+      "ma20": 17.66,
+      "rsi": 35.48,
+      "daily_return_pct": -0.8746355685131157,
       "signals": []
     },
     {
@@ -7364,6 +7236,7 @@
       "price": 66.4,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -7599,20 +7472,18 @@
       "groups": [
         "紡織"
       ],
-      "date": null,
-      "price": null,
-      "sample_days": 0,
+      "date": "2026-12-28",
+      "price": 37.7,
+      "sample_days": 280,
       "issues": [
-        "暖機不足：0/250根",
-        "缺少20日成交金額",
-        "除權息還原／交易日曆／交易狀態尚未校驗",
-        "永豐歷史行情尚未初始化"
+        "20日平均成交金額不足",
+        "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": null,
-      "ma20": null,
-      "rsi": null,
-      "daily_return_pct": null,
+      "legacy_score": 20,
+      "ma20": 38.37,
+      "rsi": 39.74,
+      "daily_return_pct": -1.8229166666666519,
       "signals": []
     },
     {
@@ -8136,46 +8007,6 @@
       "provider": "SINOPAC_SHIOAJI"
     },
     {
-      "strategy_id": "S6",
-      "strategy_version": "research-v3-sinopac",
-      "family": "short_reversal",
-      "name": "空方反轉",
-      "direction": "short",
-      "signal_date": "2026-10-19",
-      "status": "DATA_MISSING",
-      "stop_price": 84.4,
-      "target_price": 71.1,
-      "estimated_rr": 3.586,
-      "reference_price": 81.5,
-      "atr": 1.5055911523616543,
-      "anchor_time": "2026-08-28",
-      "setup_id": "1319:S6:2026-08-28",
-      "reasons": [
-        "高檔右頭轉弱",
-        "尚未跌破頸線"
-      ],
-      "high_risk": true,
-      "backtest_status": "UNVALIDATED",
-      "entry_plan": "NEXT_SESSION_OPEN",
-      "boundary": 77.7,
-      "symbol": "1319",
-      "execution_eligibility": false,
-      "data_quality": [
-        "行情日期落後最新股票",
-        "除權息還原／交易日曆／交易狀態尚未校驗"
-      ],
-      "action": "RESEARCH_CANDIDATE",
-      "primary": true,
-      "warnings": [
-        "借券可得性未確認；僅空方觀察"
-      ],
-      "stock_name": "東陽",
-      "groups": [
-        "車用零組件"
-      ],
-      "provider": "SINOPAC_SHIOAJI"
-    },
-    {
       "strategy_id": "S1",
       "strategy_version": "research-v3-sinopac",
       "family": "trend_pullback",
@@ -8326,90 +8157,20 @@
         "太陽能"
       ],
       "provider": "SINOPAC_SHIOAJI"
-    },
-    {
-      "strategy_id": "S6",
-      "strategy_version": "research-v3-sinopac",
-      "family": "short_reversal",
-      "name": "空方反轉",
-      "direction": "short",
-      "signal_date": "2026-10-19",
-      "status": "DATA_MISSING",
-      "stop_price": 78.3,
-      "target_price": 51.6,
-      "estimated_rr": 8.536,
-      "reference_price": 75.5,
-      "atr": 4.030802222810091,
-      "anchor_time": "2026-09-03",
-      "setup_id": "1326:S6:2026-09-03",
-      "reasons": [
-        "高檔右頭轉弱",
-        "尚未跌破頸線"
-      ],
-      "high_risk": true,
-      "backtest_status": "UNVALIDATED",
-      "entry_plan": "NEXT_SESSION_OPEN",
-      "boundary": 64.9,
-      "symbol": "1326",
-      "execution_eligibility": false,
-      "data_quality": [
-        "行情日期落後最新股票",
-        "除權息還原／交易日曆／交易狀態尚未校驗"
-      ],
-      "action": "RESEARCH_CANDIDATE",
-      "primary": true,
-      "warnings": [
-        "借券可得性未確認；僅空方觀察"
-      ],
-      "stock_name": "台化",
-      "groups": [
-        "台塑四寶"
-      ],
-      "provider": "SINOPAC_SHIOAJI"
-    },
-    {
-      "strategy_id": "S6",
-      "strategy_version": "research-v3-sinopac",
-      "family": "short_reversal",
-      "name": "空方反轉",
-      "direction": "short",
-      "signal_date": "2026-10-19",
-      "status": "DATA_MISSING",
-      "stop_price": 13.15,
-      "target_price": 10.3,
-      "estimated_rr": 8.5,
-      "reference_price": 12.85,
-      "atr": 0.4399296526264826,
-      "anchor_time": "2026-09-01",
-      "setup_id": "1305:S6:2026-09-01",
-      "reasons": [
-        "高檔右頭轉弱",
-        "尚未跌破頸線"
-      ],
-      "high_risk": true,
-      "backtest_status": "UNVALIDATED",
-      "entry_plan": "NEXT_SESSION_OPEN",
-      "boundary": 11.7,
-      "symbol": "1305",
-      "execution_eligibility": false,
-      "data_quality": [
-        "行情日期落後最新股票",
-        "20日平均成交金額不足",
-        "除權息還原／交易日曆／交易狀態尚未校驗"
-      ],
-      "action": "RESEARCH_CANDIDATE",
-      "primary": true,
-      "warnings": [
-        "借券可得性未確認；僅空方觀察"
-      ],
-      "stock_name": "華夏",
-      "groups": [
-        "二線塑化"
-      ],
-      "provider": "SINOPAC_SHIOAJI"
     }
   ],
   "sectors": [
+    {
+      "name": "二線塑化",
+      "source_members": 4,
+      "active_members": 4,
+      "ready_members": 4,
+      "coverage_pct": 100.0,
+      "complete": true,
+      "average_return_pct": -0.973,
+      "above_ma20_pct": 0.0,
+      "candidate_count": 0
+    },
     {
       "name": "ABF",
       "source_members": 3,
@@ -8513,8 +8274,8 @@
       "name": "MOSFET",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 1,
-      "coverage_pct": 33.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8565,22 +8326,11 @@
       "candidate_count": 0
     },
     {
-      "name": "二線塑化",
+      "name": "伺服器",
       "source_members": 4,
       "active_members": 4,
       "ready_members": 0,
       "coverage_pct": 0.0,
-      "complete": false,
-      "average_return_pct": null,
-      "above_ma20_pct": null,
-      "candidate_count": 0
-    },
-    {
-      "name": "伺服器",
-      "source_members": 4,
-      "active_members": 4,
-      "ready_members": 1,
-      "coverage_pct": 25.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8612,8 +8362,8 @@
       "name": "儲能",
       "source_members": 4,
       "active_members": 3,
-      "ready_members": 1,
-      "coverage_pct": 33.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8689,8 +8439,8 @@
       "name": "台塑四寶",
       "source_members": 4,
       "active_members": 4,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 3,
+      "coverage_pct": 75.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8788,8 +8538,8 @@
       "name": "機殼",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 1,
-      "coverage_pct": 33.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8865,8 +8615,8 @@
       "name": "紡織",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 14.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8953,8 +8703,8 @@
       "name": "記憶體通路",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 2,
-      "coverage_pct": 28.6,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8986,8 +8736,8 @@
       "name": "車用二極體",
       "source_members": 4,
       "active_members": 4,
-      "ready_members": 1,
-      "coverage_pct": 25.0,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8997,8 +8747,8 @@
       "name": "車用零組件",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 16.7,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9008,8 +8758,8 @@
       "name": "車用電池",
       "source_members": 5,
       "active_members": 5,
-      "ready_members": 1,
-      "coverage_pct": 20.0,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9019,8 +8769,8 @@
       "name": "軍工",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 1,
-      "coverage_pct": 14.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -9162,8 +8912,8 @@
       "name": "風力發電",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 16.7,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
