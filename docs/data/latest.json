@@ -2,19 +2,19 @@
   "schema_version": "3.0",
   "strategy_version": "research-v3-sinopac",
   "provider": "SINOPAC_SHIOAJI",
-  "asof": "2026-12-28",
-  "generated_at": "2026-12-29T04:16:08.602929+08:00",
+  "asof": "2026-12-29",
+  "generated_at": "2026-12-30T01:28:51.411093+08:00",
   "mode": "EOD_RESEARCH",
   "universe": 339,
-  "data_ready": 283,
-  "current_ready": 11,
+  "data_ready": 286,
+  "current_ready": 17,
   "execution_ready": 0,
   "sync": {
     "requests": 80,
     "max_requests": 80,
     "initialized": 339,
     "usage": {
-      "remaining_bytes": 514236184,
+      "remaining_bytes": 513171130,
       "limit_bytes": 524288000
     }
   },
@@ -1545,19 +1545,18 @@
       "groups": [
         "隱形眼鏡"
       ],
-      "date": "2026-10-19",
-      "price": 89.4,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 80.6,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
       "legacy_score": 0,
-      "ma20": 94.49,
-      "rsi": 30.07,
-      "daily_return_pct": -0.6666666666666599,
+      "ma20": 80.74,
+      "rsi": 47.33,
+      "daily_return_pct": 0.6242197253433224,
       "signals": []
     },
     {
@@ -3493,18 +3492,17 @@
       "groups": [
         "再生晶圓"
       ],
-      "date": "2026-10-19",
-      "price": 867.0,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 595.0,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 10,
-      "ma20": 953.85,
-      "rsi": 30.88,
-      "daily_return_pct": -0.8009153318077833,
+      "legacy_score": 0,
+      "ma20": 652.55,
+      "rsi": 28.74,
+      "daily_return_pct": 4.385964912280693,
       "signals": []
     },
     {
@@ -5134,19 +5132,18 @@
       "groups": [
         "車用零組件"
       ],
-      "date": "2026-10-19",
-      "price": 26.85,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 22.2,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
       "legacy_score": 15,
-      "ma20": 26.4,
-      "rsi": 52.08,
-      "daily_return_pct": -2.3636363636363567,
+      "ma20": 21.21,
+      "rsi": 59.29,
+      "daily_return_pct": 2.777777777777768,
       "signals": []
     },
     {
@@ -5156,19 +5153,18 @@
       "groups": [
         "車用零組件"
       ],
-      "date": "2026-10-19",
-      "price": 29.1,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 25.1,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 0,
-      "ma20": 31.03,
-      "rsi": 36.96,
-      "daily_return_pct": -2.348993288590606,
+      "legacy_score": 15,
+      "ma20": 24.15,
+      "rsi": 53.08,
+      "daily_return_pct": 2.0325203252032464,
       "signals": []
     },
     {
@@ -5178,19 +5174,18 @@
       "groups": [
         "車用零組件"
       ],
-      "date": "2026-01-21",
-      "price": 34.5,
-      "sample_days": 102,
+      "date": "2026-12-29",
+      "price": 24.75,
+      "sample_days": 327,
       "issues": [
-        "暖機不足：102/250根",
-        "行情日期落後最新股票",
+        "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 60,
-      "ma20": 29.99,
-      "rsi": 82.21,
-      "daily_return_pct": -0.14471780028942893,
+      "legacy_score": 25,
+      "ma20": 24.51,
+      "rsi": 51.46,
+      "daily_return_pct": 2.0618556701030855,
       "signals": []
     },
     {
@@ -5225,6 +5220,7 @@
       "price": 74.3,
       "sample_days": 326,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -5329,19 +5325,19 @@
       "groups": [
         "車用電池"
       ],
-      "date": "2026-10-19",
-      "price": 83.4,
-      "sample_days": 279,
+      "date": "2026-12-18",
+      "price": 68.7,
+      "sample_days": 321,
       "issues": [
         "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 35,
-      "ma20": 82.17,
-      "rsi": 58.79,
-      "daily_return_pct": -4.137931034482756,
+      "legacy_score": 15,
+      "ma20": 67.94,
+      "rsi": 54.87,
+      "daily_return_pct": 0.29197080291971655,
       "signals": []
     },
     {
@@ -6620,6 +6616,7 @@
       "price": 60.1,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -6636,18 +6633,18 @@
       "groups": [
         "風力發電"
       ],
-      "date": "2026-10-19",
-      "price": 37.9,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 27.85,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
+        "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 25,
-      "ma20": 38.45,
-      "rsi": 50.33,
-      "daily_return_pct": -1.9404915912031084,
+      "legacy_score": 15,
+      "ma20": 27.06,
+      "rsi": 57.52,
+      "daily_return_pct": 2.2018348623853212,
       "signals": []
     },
     {
@@ -6657,18 +6654,17 @@
       "groups": [
         "風力發電"
       ],
-      "date": "2026-10-19",
-      "price": 644.0,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 671.0,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 0,
-      "ma20": 691.35,
-      "rsi": 37.89,
-      "daily_return_pct": -1.8292682926829285,
+      "legacy_score": 55,
+      "ma20": 554.38,
+      "rsi": 78.62,
+      "daily_return_pct": 10.000000000000009,
       "signals": []
     },
     {
@@ -6700,18 +6696,17 @@
       "groups": [
         "風力發電"
       ],
-      "date": "2026-10-19",
-      "price": 162.0,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 145.5,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 10,
-      "ma20": 166.43,
-      "rsi": 41.3,
-      "daily_return_pct": -1.8181818181818188,
+      "legacy_score": 35,
+      "ma20": 138.25,
+      "rsi": 64.0,
+      "daily_return_pct": 3.1914893617021267,
       "signals": []
     },
     {
@@ -6743,19 +6738,18 @@
       "groups": [
         "儲能"
       ],
-      "date": "2026-10-19",
-      "price": 14.65,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 11.4,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 0,
-      "ma20": 15.53,
-      "rsi": 37.1,
-      "daily_return_pct": -2.657807308970106,
+      "legacy_score": 35,
+      "ma20": 11.03,
+      "rsi": 54.88,
+      "daily_return_pct": 5.555555555555558,
       "signals": []
     },
     {
@@ -6791,6 +6785,7 @@
       "price": 58.3,
       "sample_days": 326,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -6811,6 +6806,7 @@
       "price": 180.5,
       "sample_days": 326,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -6831,6 +6827,7 @@
       "price": 59.6,
       "sample_days": 326,
       "issues": [
+        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
@@ -6873,6 +6870,7 @@
       "price": 9.6,
       "sample_days": 326,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -6894,6 +6892,7 @@
       "price": 10.65,
       "sample_days": 326,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -6915,6 +6914,7 @@
       "price": 9.43,
       "sample_days": 326,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -6936,6 +6936,7 @@
       "price": 9.74,
       "sample_days": 326,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -6953,19 +6954,17 @@
       "groups": [
         "電器電纜，用銅比重高"
       ],
-      "date": "2026-01-21",
-      "price": 39.65,
-      "sample_days": 102,
+      "date": "2026-12-29",
+      "price": 29.2,
+      "sample_days": 327,
       "issues": [
-        "暖機不足：102/250根",
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 55,
-      "ma20": 37.14,
-      "rsi": 66.95,
-      "daily_return_pct": -6.485849056603776,
+      "legacy_score": 0,
+      "ma20": 28.93,
+      "rsi": 49.42,
+      "daily_return_pct": 2.998236331569659,
       "signals": []
     },
     {
@@ -6975,18 +6974,18 @@
       "groups": [
         "電器電纜，用銅比重高"
       ],
-      "date": "2026-10-19",
-      "price": 35.95,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 25.5,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
+        "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 25,
-      "ma20": 36.14,
-      "rsi": 52.94,
-      "daily_return_pct": -0.2773925104022079,
+      "legacy_score": 0,
+      "ma20": 25.96,
+      "rsi": 38.46,
+      "daily_return_pct": 0.7905138339920903,
       "signals": []
     },
     {
@@ -7189,18 +7188,17 @@
       "groups": [
         "特殊鋼鐵"
       ],
-      "date": "2026-10-19",
+      "date": "2026-12-29",
       "price": 17.9,
-      "sample_days": 279,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 0,
-      "ma20": 18.15,
-      "rsi": 48.28,
+      "legacy_score": 40,
+      "ma20": 17.06,
+      "rsi": 91.18,
       "daily_return_pct": -0.2785515320334331,
       "signals": []
     },
@@ -7215,6 +7213,7 @@
       "price": 17.0,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -7364,18 +7363,17 @@
       "groups": [
         "紡織"
       ],
-      "date": "2026-10-19",
-      "price": 321.0,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 376.0,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
       "legacy_score": 10,
-      "ma20": 293.18,
-      "rsi": 82.01,
-      "daily_return_pct": -2.5796661608497695,
+      "ma20": 386.3,
+      "rsi": 35.26,
+      "daily_return_pct": -0.79155672823219,
       "signals": []
     },
     {
@@ -7385,18 +7383,17 @@
       "groups": [
         "紡織"
       ],
-      "date": "2026-10-19",
-      "price": 207.5,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 283.0,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 0,
-      "ma20": 198.5,
-      "rsi": 77.05,
-      "daily_return_pct": -1.6587677725118488,
+      "legacy_score": 55,
+      "ma20": 274.88,
+      "rsi": 55.84,
+      "daily_return_pct": -2.076124567474047,
       "signals": []
     },
     {
@@ -7406,19 +7403,18 @@
       "groups": [
         "紡織"
       ],
-      "date": "2026-10-19",
-      "price": 6.85,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 6.12,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 0,
-      "ma20": 6.92,
-      "rsi": 49.61,
-      "daily_return_pct": -1.0115606936416222,
+      "legacy_score": 15,
+      "ma20": 6.08,
+      "rsi": 50.54,
+      "daily_return_pct": 0.0,
       "signals": []
     },
     {
@@ -7428,18 +7424,18 @@
       "groups": [
         "紡織"
       ],
-      "date": "2026-10-19",
-      "price": 14.05,
-      "sample_days": 279,
+      "date": "2026-12-29",
+      "price": 10.75,
+      "sample_days": 327,
       "issues": [
-        "行情日期落後最新股票",
+        "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 55,
-      "ma20": 13.71,
-      "rsi": 58.73,
-      "daily_return_pct": -0.7067137809187218,
+      "legacy_score": 0,
+      "ma20": 10.86,
+      "rsi": 37.5,
+      "daily_return_pct": 0.0,
       "signals": []
     },
     {
@@ -7476,6 +7472,7 @@
       "price": 37.7,
       "sample_days": 280,
       "issues": [
+        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
@@ -7493,20 +7490,18 @@
       "groups": [
         "紡織"
       ],
-      "date": "2026-01-21",
-      "price": 8.0,
-      "sample_days": 102,
+      "date": "2026-12-29",
+      "price": 7.92,
+      "sample_days": 327,
       "issues": [
-        "暖機不足：102/250根",
-        "行情日期落後最新股票",
         "20日平均成交金額不足",
         "除權息還原／交易日曆／交易狀態尚未校驗"
       ],
       "provider": "SINOPAC_SHIOAJI",
-      "legacy_score": 25,
-      "ma20": 7.77,
-      "rsi": 67.68,
-      "daily_return_pct": -0.24937655860348684,
+      "legacy_score": 15,
+      "ma20": 7.84,
+      "rsi": 50.0,
+      "daily_return_pct": 1.0204081632652962,
       "signals": []
     },
     {
@@ -8161,14 +8156,14 @@
   ],
   "sectors": [
     {
-      "name": "二線塑化",
-      "source_members": 4,
-      "active_members": 4,
-      "ready_members": 4,
+      "name": "電器電纜，用銅比重高",
+      "source_members": 2,
+      "active_members": 2,
+      "ready_members": 2,
       "coverage_pct": 100.0,
       "complete": true,
-      "average_return_pct": -0.973,
-      "above_ma20_pct": 0.0,
+      "average_return_pct": 1.894,
+      "above_ma20_pct": 50.0,
       "candidate_count": 0
     },
     {
@@ -8326,6 +8321,17 @@
       "candidate_count": 0
     },
     {
+      "name": "二線塑化",
+      "source_members": 4,
+      "active_members": 4,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
+      "complete": false,
+      "average_return_pct": null,
+      "above_ma20_pct": null,
+      "candidate_count": 0
+    },
+    {
       "name": "伺服器",
       "source_members": 4,
       "active_members": 4,
@@ -8362,8 +8368,8 @@
       "name": "儲能",
       "source_members": 4,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8417,8 +8423,8 @@
       "name": "再生晶圓",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8439,8 +8445,8 @@
       "name": "台塑四寶",
       "source_members": 4,
       "active_members": 4,
-      "ready_members": 3,
-      "coverage_pct": 75.0,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8560,8 +8566,8 @@
       "name": "特殊鋼鐵",
       "source_members": 2,
       "active_members": 2,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 50.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8615,8 +8621,8 @@
       "name": "紡織",
       "source_members": 7,
       "active_members": 7,
-      "ready_members": 1,
-      "coverage_pct": 14.3,
+      "ready_members": 5,
+      "coverage_pct": 71.4,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8747,8 +8753,8 @@
       "name": "車用零組件",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 1,
-      "coverage_pct": 16.7,
+      "ready_members": 3,
+      "coverage_pct": 50.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8835,19 +8841,8 @@
       "name": "隱形眼鏡",
       "source_members": 4,
       "active_members": 3,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
-      "complete": false,
-      "average_return_pct": null,
-      "above_ma20_pct": null,
-      "candidate_count": 0
-    },
-    {
-      "name": "電器電纜，用銅比重高",
-      "source_members": 2,
-      "active_members": 2,
-      "ready_members": 0,
-      "coverage_pct": 0.0,
+      "ready_members": 1,
+      "coverage_pct": 33.3,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8912,8 +8907,8 @@
       "name": "風力發電",
       "source_members": 6,
       "active_members": 6,
-      "ready_members": 1,
-      "coverage_pct": 16.7,
+      "ready_members": 3,
+      "coverage_pct": 50.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
@@ -8956,8 +8951,8 @@
       "name": "黃金",
       "source_members": 3,
       "active_members": 3,
-      "ready_members": 1,
-      "coverage_pct": 33.3,
+      "ready_members": 0,
+      "coverage_pct": 0.0,
       "complete": false,
       "average_return_pct": null,
       "above_ma20_pct": null,
